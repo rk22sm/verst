@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ВЕРСТА — ванпейджер</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,560;7..72,700&family=Manrope:wght@440;560;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#140e0c; --paper:#f4e7d4; --ink:#24140f; --amber:#e3923a; --dim:#b5a494; --line:rgba(244,231,212,.16); }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--paper); font-family:Manrope, "Segoe UI", sans-serif; }
+    main { width:min(980px, calc(100% - 32px)); margin:0 auto; padding:28px 0 48px; }
+    header { display:flex; justify-content:space-between; gap:16px; align-items:flex-end; flex-wrap:wrap; }
+    h1 { font-family:Literata, Georgia, serif; font-weight:560; font-size:64px; line-height:.86; margin:0; letter-spacing:-.03em; }
+    h2 { font-family:Literata, Georgia, serif; font-weight:560; font-size:22px; margin:0 0 6px; }
+    p { margin:0; line-height:1.45; }
+    .en { color:var(--dim); max-width:46ch; }
+    a.play { background:var(--amber); color:var(--ink); text-decoration:none; font-weight:700; border-radius:999px; padding:10px 16px; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:22px; }
+    article { background:var(--paper); color:var(--ink); border-radius:14px; padding:14px 16px; }
+    article.wide { grid-column:1 / -1; }
+    ul { margin:6px 0 0; padding-left:18px; }
+    li { margin:3px 0; }
+    .kicker { letter-spacing:.12em; text-transform:uppercase; font-size:11px; color:var(--amber); }
+    @media (max-width:720px) { .grid { grid-template-columns:1fr; } h1 { font-size:48px; } }
+    @media print {
+      body { background:#fff; color:#000; }
+      article { break-inside:avoid; }
+      a.play { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="kicker">GamesUp42 · prototype</p>
+    <header>
+      <div>
+        <h1>ВЕРСТА</h1>
+        <p>Двенадцать ночей у последнего верстового огня.</p>
+        <p class="en">VERST. Keep the last mile-fire burning for twelve nights.</p>
+      </div>
+      <a class="play" href="index.html">Играть</a>
+    </header>
+
+    <div class="grid">
+      <article>
+        <h2>О чём игра</h2>
+        <p>Вы держите огонь на последнем верстовом столбе. Каждую ночь к нему выходят четверо: люди, звери, буря, торг, знаки или мор. Углей хватает примерно на троих. Кого оставить без ответа — вот и есть решение.</p>
+      </article>
+      <article>
+        <h2>Что делает игрок</h2>
+        <p>Кладёт карты на подходы. «Впустить», «Свалить», «Раздуть», «Сделка» и другие работают по-разному в зависимости от того, кто пришёл. На рассвете холод забирает тепло, рты забирают зерно. Зима кончается, если кончается любое из двух.</p>
+      </article>
+      <article>
+        <h2>Чем выделяется</h2>
+        <p>Это не забег по карте и не бой колодой в чистом виде. Это распределение внимания: один ответ всегда остаётся пустым. Два способа победить — дожить до двенадцатого рассвета или построить маяк и довести доверие до 8, чтобы караван пришёл раньше. Гость, которого впустили, помогает и ест.</p>
+      </article>
+      <article>
+        <h2>Почему в неё играют ещё раз</h2>
+        <p>Ночь читается за минуту, а ошибка видна в счёте до того, как вы её подтвердили. На 5-й и 9-й ночи дорога сворачивает и меняет остаток зимы. После зимы открываются заимка, часовня и чёрная верста, где скрыты уже два подхода.</p>
+      </article>
+      <article class="wide">
+        <h2>Тридцать минут</h2>
+        <p>Полная зима — 12 ночей, два поворота дороги и утренний выбор после каждой. Внимательная партия занимает около получаса. Короткая смерть — не конец содержания: журнал, три стартовых двора и второй заход на тех же правилах. Финальный арт не нужен, чтобы почувствовать цикл.</p>
+      </article>
+      <article>
+        <h2>Коммерческий потенциал</h2>
+        <p>Ориентир — Steam, цена около $9.99, аудитория roguelite и уютного выживания. Рядом по ощущению: Slay the Spire (короткий забег и драфт), Against the Storm (зима и дефицит), Reigns (ясное решение на одном экране). Демо — этот прототип. Капсула читается без обучения: столб, огонь, снег, четыре гостя.</p>
+      </article>
+      <article>
+        <h2>Полная игра за 6 месяцев</h2>
+        <ul>
+          <li>Месяц 1. Полировка цикла, обучение, геймпад, сохранение.</li>
+          <li>Месяц 2. Арт в одной технике (гравюра), музыка, около 20 новых подходов.</li>
+          <li>Месяц 3. Вторая область — оттепель. Зима становится главой, а не всей игрой.</li>
+          <li>Месяц 4. Локализация RU/EN как в прототипе, доступность, страница Steam, демо.</li>
+          <li>Месяц 5. Плейтесты, баланс, концовки, ежедневное зерно зимы.</li>
+          <li>Месяц 6. Трейлер, демо наружу, релиз. Без сетевой части и без 3D.</li>
+        </ul>
+      </article>
+      <article class="wide">
+        <h2>Технология и AI</h2>
+        <p>HTML, CSS и JavaScript без сборки и без сервера. Игра открывается по прямой ссылке, без регистрации и без скачивания. Правила отделены от интерфейса: <code>js/engine.js</code> считается в Node, прогноз на экране и ночное разрешение дают одни и те же числа.</p>
+        <p style="margin-top:8px">Для реализации, текстов подходов и первого баланса использовались ИИ-инструменты. Счёт сверен вручную: партия в браузере и серия из 40 забегов, где прогноз не видит скрытые подходы.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

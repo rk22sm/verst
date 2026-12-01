@@ -1,0 +1,15 @@
+# Editor and local agent data. These are not part of the game.
+.cursor/
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# The game is static. If a build is added later, keep its output out of git.
+node_modules/
+dist/
+build/
+.cache/
+*.log
